@@ -1,4 +1,7 @@
 # Dual-mode RC-chain ADC (N = 4, SKY130) — final design (comparator V2)
+## System block diagram
+
+![Dual-mode RC-chain ADC - complete system](docs/dual_adc_system_block_diagram.svg)
 
 This is an amplifier-less, 4th-order RC-chain ADC with one select pin, `sel`:
 
